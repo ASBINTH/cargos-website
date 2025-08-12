@@ -1,0 +1,15 @@
+/* Video Section */
+#video {
+  position: relative;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+/* Video Styling */
+.video1 {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}

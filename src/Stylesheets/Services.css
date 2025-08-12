@@ -1,0 +1,72 @@
+.accordion-wrapper {
+  max-width: 95%;
+  margin: 60px auto;
+  padding: 40px 20px;
+}
+
+.accordion-heading {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 30px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.accordion {
+  background-color: #f1ece8;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e0dbd7;
+}
+
+.accordion-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-size: 36px;
+  padding: 24px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.accordion-title:hover {
+  background-color: #e9e4e0;
+}
+
+.accordion-content {
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 0 24px 24px;
+  font-family: 'Arial', sans-serif;
+  color: #444;
+}
+
+
+/* Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .accordion-heading {
+    font-size: 24px;
+  }
+
+  .accordion-title {
+    font-size: 16px;
+  }
+
+  .accordion-content {
+    font-size: 14px;
+  }
+}

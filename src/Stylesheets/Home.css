@@ -1,0 +1,146 @@
+.hero-section {
+  text-align: center;
+  background-color: #f1e8e2;
+  margin-bottom: 0;
+}
+
+.hero-title {
+  font-size: 6rem;
+  color: #ef4b00;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin: 1rem 0;
+  color: #333;
+}
+
+.quote-btn {
+  padding: 0.8rem 1.5rem;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.quote-btn:hover {
+  background-color: #d81a05;
+}
+
+
+.box-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  margin-top: 3rem;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 1400px;
+  height: 400px;
+  max-width: 95%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+
+.Notes {
+  width: 100%;
+  /* margin-left: calc(-50vw + 50%); */
+  background-color: #eaff00;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 20px 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-sizing: border-box;
+  margin-top: 0;
+}
+
+/* ====== Responsive Media Queries ====== */
+
+
+@media (min-width: 1025px) {
+  .hero-title {
+    font-size: 6rem;
+  }
+
+  .Notes {
+    font-size: 1.1rem;
+    padding: 25px 40px;
+  }
+
+  .box {
+    width: 1200px;
+    height: auto;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1024px) {
+  
+
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .quote-btn {
+    max-width: 300px;
+    width: 100%;
+  }
+
+  .Notes {
+    font-size: 1rem;
+    padding: 20px;
+  }
+
+  .box {
+    width: 90%;
+    height: auto;
+  }
+}
+
+
+@media (max-width: 700px) {
+  
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+  }
+
+  .quote-btn {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .box {
+    width: 100%;
+    height: auto;
+    margin: 0 10px;
+  }
+
+  .Notes {
+    font-size: 0.95rem;
+    padding: 15px;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

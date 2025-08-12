@@ -1,0 +1,121 @@
+/* Top spacer or section divider */
+.contact-top {
+  height: 60px;
+  background-color: #fff;
+}
+
+/* Main Section */
+.quote-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  background-color: white;
+  flex-wrap: wrap;
+}
+
+/* Left Form Area */
+.quote-left {
+  flex: 1;
+  padding-right: 40px;
+  min-width: 300px;
+}
+
+/* Form Heading */
+.quote-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.quote-subtitle {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Form */
+.quote-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.quote-form input,
+.quote-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #fff;
+  resize: none;
+}
+
+.quote-form input:focus,
+.quote-form textarea:focus {
+  outline: none;
+  border: 1px solid #999;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Submit Button */
+.quote-form button {
+  background-color: orangered;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quote-form button:hover {
+  background-color: #cc3700;
+}
+
+/* Right Image Area */
+.quote-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 300px;
+  margin-top: 40px;
+}
+
+.quote-image {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .quote-section {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .quote-left {
+    padding-right: 0;
+  }
+
+  .quote-title {
+    font-size: 24px;
+  }
+
+  .quote-form input,
+  .quote-form textarea {
+    font-size: 14px;
+  }
+}

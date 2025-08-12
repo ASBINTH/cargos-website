@@ -1,0 +1,35 @@
+.faq-placeholder-section {
+  background-color: #eb4b00; 
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.faq-card {
+  background-color: white;
+  padding: 60px 40px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 85%;
+  width: 100%;
+}
+
+.faq-icon {
+  width: 150px;
+  height: 130px;
+  margin-bottom: 20px;
+}
+
+.faq-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.faq-subtext {
+  font-size: 14px;
+  color: #555;
+}
+
